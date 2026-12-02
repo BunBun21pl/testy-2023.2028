@@ -1,0 +1,328 @@
+{
+  "id": "reported-speech",
+  "title": "Reported speech – mowa zależna",
+  "level": "B1–B2",
+  "summary": "Jak przekazywać cudze słowa: następstwo czasów, zmiany zaimków i określeń czasu, pytania oraz polecenia.",
+  "sections": [
+    {
+      "title": "Czym jest mowa zależna",
+      "text": "Mowa zależna (reported speech) to **przekazywanie cudzych słów** bez cytowania ich dosłownie.\n- mowa niezależna: *Tom said, \"I **am** tired.\"*\n- mowa zależna: *Tom said (that) he **was** tired.*\n\nSłowo **that** po *said* albo *told* można pominąć.\n\n**say** czy **tell**?\n- **say** – bez osoby albo z **to**: *She said (to me) that…*\n- **tell** – zawsze z osobą, bez to: *She **told me** that…* (nie: told to me)",
+      "examples": [
+        {
+          "text": "\"I work in a warehouse.\" → He said he worked in a warehouse.",
+          "translation": "„Pracuję w magazynie.” → Powiedział, że pracuje w magazynie."
+        },
+        {
+          "text": "She told me (that) the parcel had arrived.",
+          "translation": "Powiedziała mi, że paczka dotarła."
+        }
+      ]
+    },
+    {
+      "title": "Następstwo czasów – czas cofa się o jeden krok",
+      "text": "Gdy czasownik wprowadzający jest w przeszłości (*said, told*), czas w przekazywanym zdaniu zwykle **cofa się**:\n- Present Simple → **Past Simple**: *\"I live here.\"* → he said he **lived** there\n- Present Continuous → **Past Continuous**: *\"I'm working.\"* → he said he **was working**\n- Past Simple → **Past Perfect**: *\"I saw it.\"* → she said she **had seen** it\n- Present Perfect → **Past Perfect**: *\"I've finished.\"* → he said he **had finished**\n- will → **would**: *\"I'll call you.\"* → she said she **would call** me\n- can → **could**, may → **might**, must → **had to**: *\"I must go.\"* → he said he **had to** go\n\n**Past Perfect** oraz **would, could, should, might** zostają bez zmian.",
+      "examples": [
+        {
+          "text": "\"We are loading the truck.\" → They said they were loading the truck.",
+          "translation": "„Ładujemy ciężarówkę.” → Powiedzieli, że ładują ciężarówkę."
+        },
+        {
+          "text": "\"I will send the invoice.\" → She said she would send the invoice.",
+          "translation": "„Wyślę fakturę.” → Powiedziała, że wyśle fakturę."
+        }
+      ]
+    },
+    {
+      "title": "Zmiany zaimków i określeń czasu i miejsca",
+      "text": "Zmieniamy też słowa zależne od tego, **kto**, **kiedy** i **gdzie** mówił:\n- I → he/she, my → his/her, we → they\n- **now** → then\n- **today** → that day, **tonight** → that night\n- **yesterday** → the day before / the previous day\n- **tomorrow** → the next day / the following day\n- **last week** → the week before, **next week** → the following week\n- **ago** → before\n- **here** → there, **this** → that, **these** → those",
+      "examples": [
+        {
+          "text": "\"I'll do it tomorrow.\" → He said he would do it the next day.",
+          "translation": "„Zrobię to jutro.” → Powiedział, że zrobi to następnego dnia."
+        },
+        {
+          "text": "\"I met her yesterday.\" → She said she had met her the day before.",
+          "translation": "„Spotkałam ją wczoraj.” → Powiedziała, że spotkała ją dzień wcześniej."
+        }
+      ]
+    },
+    {
+      "title": "Pytania w mowie zależnej",
+      "text": "Pytanie w mowie zależnej ma **szyk zdania oznajmującego** (podmiot przed czasownikiem), nie ma **do/does/did** ani znaku zapytania:\n- pytania z **wh-** (what, where, when…): *\"Where do you live?\"* → She asked me **where I lived**.\n- pytania tak/nie – dodajemy **if** albo **whether**: *\"Are you ready?\"* → He asked **if I was** ready.\n\nCzasownik wprowadzający: **ask**, *want to know*, *wonder*.",
+      "examples": [
+        {
+          "text": "\"What time does the train leave?\" → He asked what time the train left.",
+          "translation": "„O której odjeżdża pociąg?” → Zapytał, o której odjeżdża pociąg."
+        },
+        {
+          "text": "\"Have you signed the CMR?\" → The driver asked if I had signed the CMR.",
+          "translation": "„Podpisałeś CMR?” → Kierowca zapytał, czy podpisałem CMR."
+        }
+      ]
+    },
+    {
+      "title": "Polecenia i prośby",
+      "text": "Polecenia i prośby przekazujemy przez **tell / ask + osoba + to + bezokolicznik**:\n- *\"Close the door.\"* → She **told me to close** the door.\n- *\"Please help me.\"* → He **asked me to help** him.\n- przeczenie: **not to**: *\"Don't be late.\"* → The teacher told us **not to be** late.",
+      "examples": [
+        {
+          "text": "\"Don't park here.\" → The guard told the driver not to park there.",
+          "translation": "„Nie parkuj tutaj.” → Strażnik kazał kierowcy nie parkować tam."
+        }
+      ]
+    },
+    {
+      "title": "Kiedy czas się NIE cofa",
+      "text": "- gdy czasownik wprowadzający jest w czasie teraźniejszym: *He **says** he **is** tired.*\n- gdy informacja jest nadal prawdziwa albo to ogólna prawda – cofnięcie jest wtedy możliwe, ale nieobowiązkowe: *She said Warsaw **is** the capital of Poland.*",
+      "examples": [
+        {
+          "text": "Tom says he can't come today.",
+          "translation": "Tom mówi, że nie może dziś przyjść."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs-01",
+      "q": "\"I am tired.\" → He said he ___ tired.",
+      "correct": "was",
+      "wrong": [
+        "is",
+        "has been",
+        "had"
+      ],
+      "why": "Present Simple → Past Simple."
+    },
+    {
+      "id": "rs-02",
+      "q": "\"I'm watching TV.\" → She said she ___ TV.",
+      "correct": "was watching",
+      "wrong": [
+        "is watching",
+        "watched",
+        "had watching"
+      ],
+      "why": "Present Continuous → Past Continuous."
+    },
+    {
+      "id": "rs-03",
+      "q": "\"I saw the accident.\" → He said he ___ the accident.",
+      "correct": "had seen",
+      "wrong": [
+        "saw",
+        "has seen",
+        "was seen"
+      ],
+      "why": "Past Simple → Past Perfect."
+    },
+    {
+      "id": "rs-04",
+      "q": "\"I will call you.\" → She said she ___ me.",
+      "correct": "would call",
+      "wrong": [
+        "will call",
+        "called",
+        "would called"
+      ],
+      "why": "will → would."
+    },
+    {
+      "id": "rs-05",
+      "q": "\"I can drive a truck.\" → He said he ___ a truck.",
+      "correct": "could drive",
+      "wrong": [
+        "can drive",
+        "could drove",
+        "can drove"
+      ],
+      "why": "can → could."
+    },
+    {
+      "id": "rs-06",
+      "q": "\"I must finish the report.\" → She said she ___ the report.",
+      "correct": "had to finish",
+      "wrong": [
+        "must finished",
+        "has to finish",
+        "had finish"
+      ],
+      "why": "must → had to."
+    },
+    {
+      "id": "rs-07",
+      "q": "\"We've delivered the goods.\" → They said they ___ the goods.",
+      "correct": "had delivered",
+      "wrong": [
+        "have delivered",
+        "delivered had",
+        "were delivered"
+      ],
+      "why": "Present Perfect → Past Perfect."
+    },
+    {
+      "id": "rs-08",
+      "q": "\"I'll do it tomorrow.\" → He said he would do it ___.",
+      "correct": "the next day",
+      "wrong": [
+        "tomorrow",
+        "the day before",
+        "yesterday"
+      ],
+      "why": "tomorrow → the next day / the following day."
+    },
+    {
+      "id": "rs-09",
+      "q": "\"I met him yesterday.\" → She said she had met him ___.",
+      "correct": "the day before",
+      "wrong": [
+        "yesterday",
+        "the next day",
+        "that day"
+      ],
+      "why": "yesterday → the day before / the previous day."
+    },
+    {
+      "id": "rs-10",
+      "q": "\"I live here.\" → He said he lived ___.",
+      "correct": "there",
+      "wrong": [
+        "here",
+        "this",
+        "that place here"
+      ],
+      "why": "here → there."
+    },
+    {
+      "id": "rs-11",
+      "q": "Wybierz poprawne zdanie:",
+      "correct": "She told me that she was busy.",
+      "wrong": [
+        "She told to me that she was busy.",
+        "She said me that she was busy.",
+        "She told that she was busy to me."
+      ],
+      "why": "tell + osoba bez to; say bez osoby."
+    },
+    {
+      "id": "rs-12",
+      "q": "He ___ that he was hungry.",
+      "correct": "said",
+      "wrong": [
+        "told",
+        "told me to",
+        "said me"
+      ],
+      "why": "say bez osoby; told wymaga dopełnienia (told me)."
+    },
+    {
+      "id": "rs-13",
+      "q": "\"Where do you work?\" → She asked me where ___.",
+      "correct": "I worked",
+      "wrong": [
+        "did I work",
+        "do I work",
+        "I did work"
+      ],
+      "why": "Szyk zdania oznajmującego, bez did, czas cofnięty."
+    },
+    {
+      "id": "rs-14",
+      "q": "\"Are you ready?\" → He asked ___ ready.",
+      "correct": "if I was",
+      "wrong": [
+        "was I",
+        "if was I",
+        "that I was"
+      ],
+      "why": "Pytanie tak/nie → if/whether + szyk oznajmujący."
+    },
+    {
+      "id": "rs-15",
+      "q": "\"What time does the bus leave?\" → He asked what time ___.",
+      "correct": "the bus left",
+      "wrong": [
+        "did the bus leave",
+        "does the bus leave",
+        "the bus leaves did"
+      ],
+      "why": "Bez does/did, szyk oznajmujący, czas cofnięty."
+    },
+    {
+      "id": "rs-16",
+      "q": "\"Close the window.\" → The teacher told us ___ the window.",
+      "correct": "to close",
+      "wrong": [
+        "close",
+        "closing",
+        "that we close"
+      ],
+      "why": "Polecenie: tell + osoba + to + bezokolicznik."
+    },
+    {
+      "id": "rs-17",
+      "q": "\"Don't be late.\" → She told us ___ late.",
+      "correct": "not to be",
+      "wrong": [
+        "don't be",
+        "to not being",
+        "not be"
+      ],
+      "why": "Zakaz: tell + osoba + not to + bezokolicznik."
+    },
+    {
+      "id": "rs-18",
+      "q": "\"Please help me.\" → He asked me ___ him.",
+      "correct": "to help",
+      "wrong": [
+        "help",
+        "helping",
+        "that I help"
+      ],
+      "why": "Prośba: ask + osoba + to + bezokolicznik."
+    },
+    {
+      "id": "rs-19",
+      "q": "Kiedy czas w mowie zależnej się NIE cofa?",
+      "correct": "gdy czasownik wprowadzający jest w czasie teraźniejszym, np. He says…",
+      "wrong": [
+        "gdy zdanie jest długie",
+        "gdy mówimy o przeszłości",
+        "zawsze po said"
+      ],
+      "why": "He says he is tired – brak cofnięcia."
+    },
+    {
+      "id": "rs-20",
+      "q": "\"I had already eaten.\" → He said he ___ already eaten.",
+      "correct": "had",
+      "wrong": [
+        "has had",
+        "had had",
+        "was"
+      ],
+      "why": "Past Perfect zostaje bez zmian."
+    },
+    {
+      "id": "rs-21",
+      "q": "\"This is my car.\" → She said ___ was her car.",
+      "correct": "that",
+      "wrong": [
+        "this",
+        "these",
+        "here"
+      ],
+      "why": "this → that."
+    },
+    {
+      "id": "rs-22",
+      "q": "Czego NIE ma w pytaniu w mowie zależnej?",
+      "correct": "do/does/did i znaku zapytania",
+      "wrong": [
+        "podmiotu",
+        "czasownika",
+        "słowa pytającego what/where"
+      ],
+      "why": "She asked where I lived – bez did i bez „?”."
+    }
+  ]
+}
